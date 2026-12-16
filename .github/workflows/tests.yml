@@ -42,6 +42,9 @@ jobs:
           coverage: none
 
       - name: Install dependencies
+        # Older Laravel compatibility targets are blocked by Composer's advisory filter.
+        env:
+          COMPOSER_POLICY_ADVISORIES_BLOCK: "0"
         run: |
           composer require "illuminate/support:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" --dev --no-interaction --no-update
           composer update --prefer-dist --no-interaction --no-progress
