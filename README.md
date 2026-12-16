@@ -1,9 +1,11 @@
-# Laravel Paymish
+<h1 align="center">Laravel Paymish</h1>
 
-[![Latest Version on Packagist](https://poser.pugx.org/bhekor/laravel-paymish/v/stable.svg)](https://packagist.org/packages/bhekor/laravel-paymish)
-[![Total Downloads](https://poser.pugx.org/bhekor/laravel-paymish/downloads.svg)](https://packagist.org/packages/bhekor/laravel-paymish)
-[![Tests](https://github.com/bhekor/laravel-paymish/actions/workflows/tests.yml/badge.svg)](https://github.com/bhekor/laravel-paymish/actions/workflows/tests.yml)
-[![License](https://poser.pugx.org/bhekor/laravel-paymish/license.svg)](https://github.com/bhekor/laravel-paymish/blob/main/LICENSE.md)
+<p align="center">
+  <a href="https://packagist.org/packages/bhekor/laravel-paymish"><img src="https://poser.pugx.org/bhekor/laravel-paymish/v/stable.svg" alt="Latest Version on Packagist"></a>
+  <a href="https://packagist.org/packages/bhekor/laravel-paymish"><img src="https://poser.pugx.org/bhekor/laravel-paymish/downloads.svg" alt="Total Downloads"></a>
+  <a href="https://github.com/bhekor/laravel-paymish/actions/workflows/tests.yml"><img src="https://github.com/bhekor/laravel-paymish/actions/workflows/tests.yml/badge.svg?branch=main" alt="Tests"></a>
+  <a href="https://github.com/bhekor/laravel-paymish/blob/main/LICENSE.md"><img src="https://poser.pugx.org/bhekor/laravel-paymish/license.svg" alt="License"></a>
+</p>
 
 Laravel package for the [Paymish](https://paymish.com) payment gateway. Covers transactions, transfers, virtual accounts, subscriptions, products, customers, and more.
 
